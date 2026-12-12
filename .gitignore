@@ -1,0 +1,28 @@
+# ===== Build / file sinh tự động =====
+cmake_gcc/build/
+autogen/
+*.s37
+*.hex
+*.bin
+*.out
+*.map
+*.o
+*.obj
+
+# ===== File sao lưu, cấu hình riêng của máy =====
+*.bak
+*.bak[0-9]
+.vscode/
+*.slps
+*.pintool
+vscode.conf
+
+# ===== Dữ liệu (nặng + giấy phép ESC-50 CC BY-NC) =====
+raw/
+data/
+*.zip
+*.wav
+
+# ===== File riêng của Studio =====
+.projectlinkstore
+.silabsExtContext

@@ -1,0 +1,9 @@
+id: edge_impulse_extension
+label: Edge Impulse Model
+version: 1.0.0
+description: Extension consists of the Edge Impulse Model
+component_path:
+- path: ei-model
+sdk:
+  id: simplicity_sdk
+  version: 2026.6.2
