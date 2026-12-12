@@ -247,7 +247,7 @@ sound_alert.slcp          File project Simplicity Studio
 
 ---
 
-## 🙏 Ghi công
+## 🙏 Tham khảo
 
 - K. J. Piczak, *ESC: Dataset for Environmental Sound Classification*, ACM Multimedia 2015.
 - Edge Impulse SDK, TensorFlow Lite Micro, CMSIS-NN.
